@@ -1,0 +1,309 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#222;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#0d1b2a;
+    color:white;
+    position:sticky;
+    top:0;
+}
+
+header h1{
+    font-size:32px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00b4d8;
+}
+
+header button{
+    padding:10px 22px;
+    border:none;
+    background:#00b4d8;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+header button:hover{
+    background:#0096c7;
+    transform:scale(1.05);
+}
+
+/* HERO SECTION */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px;
+    background:linear-gradient(to right,#0d1b2a,#1b263b);
+    color:white;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero-text button{
+    padding:14px 30px;
+    border:none;
+    background:#00b4d8;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.hero-text button:hover{
+    transform:translateY(-5px);
+    background:#0096c7;
+}
+
+.hero-image img{
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* ABOUT */
+
+.about{
+    text-align:center;
+    padding:80px 50px;
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+    color:#0d1b2a;
+}
+
+.about p{
+    font-size:18px;
+    width:70%;
+    margin:auto;
+    line-height:30px;
+}
+
+/* STATS */
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:220px;
+    padding:40px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h1{
+    color:#0077b6;
+    margin-bottom:10px;
+    font-size:40px;
+}
+
+/* TEACHERS */
+
+.teachers{
+    padding:80px 50px;
+    text-align:center;
+}
+
+.teachers h2{
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.teacher-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.teacher-card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.teacher-card:hover{
+    transform:translateY(-10px);
+}
+
+.teacher-card img{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+.teacher-card h3{
+    margin-bottom:10px;
+}
+
+.teacher-card p{
+    margin-bottom:15px;
+}
+
+.teacher-card button{
+    padding:10px 20px;
+    border:none;
+    background:#0077b6;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* NOTICE */
+
+.notice{
+    background:#0d1b2a;
+    color:white;
+    padding:80px;
+}
+
+.notice h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.notice ul{
+    width:60%;
+    margin:auto;
+    font-size:20px;
+    line-height:50px;
+}
+
+/* GALLERY */
+
+.gallery{
+    text-align:center;
+    padding:80px 30px;
+}
+
+.gallery h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.gallery img{
+    width:300px;
+    margin:15px;
+    border-radius:20px;
+    transition:0.3s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACT */
+
+.contact{
+    background:white;
+    padding:80px;
+    text-align:center;
+}
+
+.contact h2{
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+.contact input,
+.contact textarea{
+    width:50%;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.contact textarea{
+    height:150px;
+}
+
+.contact button{
+    padding:14px 30px;
+    border:none;
+    background:#0077b6;
+    color:white;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0d1b2a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer h3{
+    margin-bottom:10px;
+    font-size:28px;
+}
+
+footer p{
+    margin:8px 0;
+}
